@@ -1,11 +1,10 @@
 # The Privacy Policy for the Helsinki City Feeback App
-The Helpalaute feedback app submits feedback or issue reports to the City when someone uses the hashtag #helpalaute in public posts on Instagram, Twitter and in visitor posts to the Facebook page.
+The Helpalaute feedback app submits feedback or issue reports to the City when someone uses the hashtag #helpalaute in a public post on Twitter or in a message sent to the Facebook page.
 
 The processed and stored data are:
 1. The textual contents of the social media post
 * on Twitter only tweets, not retweets or replies
-* 1. on Instagram only public posts, not comments
-* 1. on Facebook the visitor posts to the facebook.com/helpalaute page
+* on Facebook messages to the facebook.com/helpalaute page
 1. The link to the original social media post
 1. The link(s) to the attached images
 1. The coordinates associated with the social media post, if available
